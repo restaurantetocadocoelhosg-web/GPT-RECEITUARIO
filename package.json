@@ -3,6 +3,9 @@
   "version": "4.0.0",
   "description": "Receituário Toca do Coelho com ficha técnica e Organizador IA",
   "main": "server.js",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js"
