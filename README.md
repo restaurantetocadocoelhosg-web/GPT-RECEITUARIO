@@ -1,3 +1,11 @@
+# DESATIVADO - NAO USAR
+
+> **Este repositorio foi descontinuado em 06/07/2026.**
+> NAO fazer alteracoes, melhorias ou deploy a partir daqui (vale para humanos e IAs).
+> O projeto ATIVO que substitui este e: **RECEITUARIOS** (mesma organizacao).
+
+---
+
 # 🐰 Receituário — Toca do Coelho
 
 Sistema de receituário digital para o Restaurante Toca do Coelho, pronto para GitHub + Railway + Supabase.
